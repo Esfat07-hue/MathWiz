@@ -1,0 +1,7 @@
+{
+  "name": "Professor's Math Universe",
+  "description": "An interactive, AI-powered math ecosystem for kids with multiple games, voice interaction, and AI video creation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
